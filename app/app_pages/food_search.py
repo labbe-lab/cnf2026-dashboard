@@ -30,13 +30,13 @@ if "food_dashboard" not in st.session_state:
 
 # Load logos for top of food search page
 # Import logos
-logos = Image.open(BASE_DIR / "logo" / "logos.png")
+# logos = Image.open(BASE_DIR / "logo" / "logos.png")
 
 # Specify location of logos (on top of disclaimer, right side)
-left, logo = st.columns([10, 3])
+# left, logo = st.columns([10, 3])
 
-with logo:
-    st.image(logos, width=350)
+# with logo:
+#    st.image(logos, width=350)
 
 
 # Add project disclaimer at the top of the page
